@@ -13,7 +13,7 @@ body{
 .header{
   background: linear-gradient(rgba(84, 161, 238, 0.133),rgb(28, 172, 216));
   color:white;
-  padding:15px 25px;
+  padding:10px 25px;
 }
 
 .header h1{
@@ -71,11 +71,15 @@ body{
 }
 
 .footer{
-  background:linear-gradient(rgba(84, 161, 238, 0.133),rgb(28, 172, 216));;
+  background:linear-gradient(rgba(84, 161, 238, 0.123),rgb(28, 172, 216));;
   color:white;
   text-align:center;
   padding:15px;
 }
+
+
+
+
 
 table{
   width:100%;
