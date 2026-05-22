@@ -11,11 +11,7 @@ body{
 }
 
 .header{
-<<<<<<< HEAD
   background: linear-gradient(rgba(84, 161, 238, 0.133),rgb(28, 172, 216));
-=======
-  background:#1e293b;
->>>>>>> 22dad18837df7dfae67eb8152303cc9aaa398641
   color:white;
   padding:15px 25px;
 }
@@ -31,11 +27,7 @@ body{
 
 .sidebar{
   width:220px;
-<<<<<<< HEAD
   background:linear-gradient(rgba(84, 161, 238, 0.133),rgb(28, 172, 216));;
-=======
-  
->>>>>>> 22dad18837df7dfae67eb8152303cc9aaa398641
   padding:20px;
 }
 
@@ -79,11 +71,7 @@ body{
 }
 
 .footer{
-<<<<<<< HEAD
   background:linear-gradient(rgba(84, 161, 238, 0.133),rgb(28, 172, 216));;
-=======
-  background:#1e293b;
->>>>>>> 22dad18837df7dfae67eb8152303cc9aaa398641
   color:white;
   text-align:center;
   padding:15px;
