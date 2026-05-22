@@ -11,7 +11,7 @@ body{
 }
 
 .header{
-  background:#1e293b;
+  background: linear-gradient(rgba(84, 161, 238, 0.133),rgb(28, 172, 216));
   color:white;
   padding:15px 25px;
 }
@@ -27,7 +27,7 @@ body{
 
 .sidebar{
   width:220px;
-  background:#0f172a;
+  background:linear-gradient(rgba(84, 161, 238, 0.133),rgb(28, 172, 216));;
   padding:20px;
 }
 
@@ -71,7 +71,7 @@ body{
 }
 
 .footer{
-  background:#1e293b;
+  background:linear-gradient(rgba(84, 161, 238, 0.133),rgb(28, 172, 216));;
   color:white;
   text-align:center;
   padding:15px;
